@@ -1,0 +1,8 @@
+# 忽略node_modules文件夹
+node_modules/
+
+# 可根据需要添加其他需要忽略的文件/目录，例如：
+.DS_Store
+dist/
+*.log
+.env
